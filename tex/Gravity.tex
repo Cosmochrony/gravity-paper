@@ -41,8 +41,8 @@
 \title{Conditions for an Infrared Einstein Sector from Spectral Geometry}
 \author*[1]{\fnm{Jérôme} \sur{Beau}}\email{jerome.beau@cosmochrony.org}
 \affil*[1]{\orgname{Independent Researcher}, \country{France}}
-\date{12 November 2026, Version 3.8}
-\articletype{Version 3.8, 12 November 2026}
+\date{15 November 2026, Version 3.9}
+\articletype{Version 3.9, 15 November 2026}
 \hypersetup{
   pdftitle={Conditions for an Infrared Einstein Sector from Spectral Geometry},
   pdfauthor={Jérôme Beau},
@@ -69,7 +69,7 @@
   coefficient ratio satisfies $R L_4^2\ll1$, a power-counting statement that does not bound the non-local terms.
 
   Under the separate coherence-extensivity hypothesis, the determinantal Born--Infeld density is an admissible
-  tensorial completion of a supplied Einstein infrared term, but the structural conditions do not select it uniquely:
+  tensorial completion of a supplied Einstein infrared term, but its hypotheses (C1)--(C5) do not select it uniquely:
   an explicit one-parameter family of distinct admissible completions shares its infrared limit and saturation
   behaviour; among linear two-derivative carriers, the saturation condition on the Ricci endomorphism selects that
   endomorphism as the spectral carrier.
@@ -263,7 +263,7 @@
     Consequently, zeta-scale dependence is logarithmic and belongs to the four-derivative sector.
     It does not generate an $a_2\mu^2R$ term.
 
-    Cosmochrony also supplies a physical spectral resolution scale
+    We introduce a physical spectral resolution length
     $\ell_{\mathrm{sp}}$.
     To track power-sensitive local terms, we therefore introduce the separate proper-time-cutoff functional
     \begin{equation}
@@ -723,12 +723,13 @@
 
   In the capacity analysis of~\cite{Beau2026c},
   the bounded relational capacity axiom with bound
-  $c_{\mathrm{BI}}$ motivates a
-  square-root action density.
-  We formulate the corresponding admissibility conditions
-  for the gravitational sector, inherited from the
-  framework of~\cite{Beau2026m,Beau2026l}, and classify
+  $c_{\mathrm{BI}}$ motivates a saturating response of Born--Infeld type for the electromagnetic candidate
+  discussed there; that paper bounds a discrete per-node relaxation rate and does not bound curvature or select
+  a gravitational action.
+  We formulate admissibility conditions for the gravitational sector as hypotheses of this paper, and classify
   the completions they allow.
+  Neither the companion Foundation paper~\cite{Beau2026m} nor the emergence theorem~\cite{Beau2026l} states
+  conditions on a curvature endomorphism, an Einstein infrared limit or a curvature saturation boundary.
   The determinantal Born--Infeld form is an admissible
   spectral tensorial completion of the Einstein--Hilbert
   sector, but the conditions do not select it uniquely:
@@ -770,14 +771,21 @@
     \[
       S_{\mathrm{coh}}^{\mathrm{full}}[g]
       \;=\;
-      \frac{1}{16\pi G_N}\,
+      \mathcal{N}\,
       \int \mathcal{C}(g, R)\,\mathrm{d}^4 x\,,
+      \qquad
+      \mathcal{N} \;=\; \frac{2\,c_{\mathrm EH}^{\mathrm ren}}{\ell_{\mathrm{sp}}^{2}}
+      \;=\; \frac{1}{8\pi G_N\,\ell_{\mathrm{sp}}^{2}}\,.
     \]
-    where $G_N$ is the positive matched coupling defined in~\eqref{eq:cEH-matching}, not a value fixed by the minimal
-    determinant.
+    With $\mathrm{tr}\,X = \ell_{\mathrm{sp}}^{2} R$ and condition~(C2) below, the linear term of
+    $\mathcal{N}\,\mathcal{C}$ is
+    $\mathcal{N}\,\tfrac12\,\ell_{\mathrm{sp}}^{2}\sqrt{-g}\,R = c_{\mathrm EH}^{\mathrm ren}\sqrt{-g}\,R$.
+    The prefactor $\mathcal{N}$ is a normalisation chosen so that the completion reproduces the supplied Einstein
+    term with the matched coefficient~\eqref{eq:cEH-matching}; it is not a derivation of $G_N$, which remains the
+    positive matched coupling of~\eqref{eq:cEH-matching}, not a value fixed by the minimal determinant.
 
-    The following conditions encode the structural constraints
-    that any admissible tensorial completion must satisfy.
+    The following conditions are the hypotheses imposed here
+    on an admissible tensorial completion.
 
     \begin{enumerate}
       \item[\textbf{(C1)}]
@@ -805,9 +813,9 @@
       The condition is read as requiring $\Phi$ to be defined on the whole region where $I + X$ is positive and to
       vanish on its boundary.
       The completer density vanishes at maximal admissible
-      curvature rather than diverging, in accordance with
-      the capacity bound
-      of~\cite{Beau2026c}.
+      curvature rather than diverging.
+      This is an assumption of this paper: it is motivated by the saturating response discussed
+      in~\cite{Beau2026c}, whose capacity axiom bounds a discrete per-node rate and no continuum curvature.
 
       \item[\textbf{(C4)}]
       \textit{Spectral isotropy.}\;
@@ -825,11 +833,16 @@
       + S_{\mathrm{coh}}(X_2)$.
     \end{enumerate}
 
-    Conditions~(C1)--(C4) are direct consequences of the
-    covariance, infrared consistency, and algebraic saturation
-    properties formulated in the spectral framework of
-    Sections~2--5 and in~\cite{Beau2026c}.
-    Condition~(C5) is the only additional input, and it is stated as the following hypothesis.
+    Conditions~(C1)--(C5) are hypotheses of this paper; none is supplied by~\cite{Beau2026c},
+    \cite{Beau2026m} or~\cite{Beau2026l}.
+    Condition~(C1) expresses the covariance of a local scalar built from the single $g$-self-adjoint endomorphism
+    $X$, as for the spectral functional of Sections~2--5, and~(C4) follows from~(C1), since the permutations of an
+    orthonormal eigenframe lie in $\mathrm{O}(d)$.
+    Condition~(C2) requires $\Phi(0) = 1$, so that the completer carries no constant term, and fixes the coefficient
+    of the linear term; together with the choice of $\mathcal{N}$ it is a normalisation, so that the completion
+    reproduces the supplied Einstein term with the matched coefficient~\eqref{eq:cEH-matching}.
+    Condition~(C3) is an algebraic saturation assumption, not derived from the capacity axiom of~\cite{Beau2026c}.
+    Condition~(C5) is stated as the following hypothesis.
     It is not derived from Axiom~A3 of~\cite{Beau2026m}: the Foundation paper obtains non-factorisability of the
     admissible fibre only under an additional sector reading of A3, not derived (Foundation Lemma~5.6), and
     extensivity of $S_{\mathrm{coh}}$ is a further step beyond that reading.
@@ -1211,11 +1224,9 @@
       beyond them; the carrier is selected by~(C3) (Theorem~\ref{thm:uniqueness-completion}(o)).
       Three candidate sources of such input are open.
       First, a derived reduction of the tensorial sector
-      function to the scalar saturation profile
-      of~\cite{Beau2026c} would fix $h$ pointwise; at
-      present no construction identifies the eigenvalue
-      sectors of the curvature endomorphism with the scalar
-      Born--Infeld degree of freedom.
+      function to a saturation profile supplied by the capacity analysis would fix $h$ pointwise; the
+      companion paper~\cite{Beau2026c} supplies no such profile (its candidate is electromagnetic), and
+      no construction relates the eigenvalue sectors of the curvature endomorphism to it.
       Second, matching the infrared expansion of $\Phi$
       beyond first order to independently computed
       higher-order heat-kernel data would eliminate
@@ -1248,7 +1259,7 @@
       \begin{equation}\label{eq:EBI-action}
         S_{\mathrm{coh}}^{\mathrm{full}}[g]
         \;=\;
-        \frac{1}{16\pi G_N}\,
+        \frac{1}{8\pi G_N\,\ell_{\mathrm{sp}}^{2}}\,
         \int_{M}
         \Bigl[\,
         \sqrt{-\det\!\bigl(
@@ -1280,7 +1291,7 @@
       that family is an open problem
       (see the remark ``Input required for a uniqueness theorem'' following
       Theorem~\ref{thm:uniqueness-completion}).
-      Second, the spectral capacity length $\ell_{\mathrm{sp}}$ specifies the physical cutoff entering the
+      Second, the spectral cutoff length $\ell_{\mathrm{sp}}$ specifies the physical cutoff entering the
       power-sensitive contributions.
       It does not by itself fix the finite Newton constant.
     \end{remark}
