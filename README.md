@@ -125,7 +125,7 @@ Under the separate coherence-extensivity hypothesis, the determinantal Born--Inf
 \]
 
 is an admissible tensorial completion of a supplied Einstein infrared term, but the
-structural conditions do not select it uniquely: the admissible completers form the family
+admissibility conditions (C1)–(C5), which are hypotheses of the paper, do not select it uniquely: the admissible completers form the family
 \(\Phi(X)=\exp\sum_i h(\lambda_i)\) with \(h\) constrained only at the origin and at the
 saturation boundary, containing in particular
 \(\Phi_a(X)=\sqrt{\det(I+X)}\,e^{a\,\mathrm{tr}(X^2)}\) for every real \(a\).
@@ -140,6 +140,14 @@ carrier and \(h\) obeying the constraints above, the saturation condition, appli
 \(I+X\), selects \(\alpha=0\) (Theorem 1(o), which does not use [H-ext]); the non-uniqueness of the completion
 lies in \(h\).
 This classification does not determine the finite Einstein coefficient.
+The completion is normalised by the prefactor \(\mathcal N=1/(8\pi G_N\ell_{\mathrm{sp}}^2)\), chosen so that its
+linear term \(\mathcal N\,\tfrac12\ell_{\mathrm{sp}}^2\sqrt{-g}\,R\) reproduces the supplied Einstein term with the
+matched coefficient \(c_{\mathrm{EH}}^{\mathrm{ren}}=1/(16\pi G_N)\); this is a normalisation, not a derivation of
+\(G_N\).
+(C1) expresses covariance and implies (C4); (C2) is the normalisation of the linear term; (C3), the algebraic
+saturation boundary, and (C5), coherence extensivity [H-ext], are assumptions. None of them is supplied by the
+BornInfeld companion paper, whose capacity axiom bounds a discrete per-node rate and no continuum curvature, nor by
+the Foundation paper or the ENI theorem.
 
 ## Interpretive status
 
