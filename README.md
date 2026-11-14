@@ -144,7 +144,7 @@ The completion is normalised by the prefactor \(\mathcal N=1/(8\pi G_N\ell_{\mat
 linear term \(\mathcal N\,\tfrac12\ell_{\mathrm{sp}}^2\sqrt{-g}\,R\) reproduces the supplied Einstein term with the
 matched coefficient \(c_{\mathrm{EH}}^{\mathrm{ren}}=1/(16\pi G_N)\); this is a normalisation, not a derivation of
 \(G_N\).
-(C1) expresses covariance and implies (C4); (C2) is the normalisation of the linear term; (C3), the algebraic
+(C1) expresses covariance and implies (C4); (C2), which excludes a constant term, together with the choice of \(\mathcal N\) normalises the linear term; (C3), the algebraic
 saturation boundary, and (C5), coherence extensivity [H-ext], are assumptions. None of them is supplied by the
 BornInfeld companion paper, whose capacity axiom bounds a discrete per-node rate and no continuum curvature, nor by
 the Foundation paper or the ENI theorem.
