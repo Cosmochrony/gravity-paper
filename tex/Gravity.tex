@@ -41,8 +41,8 @@
 \title{Conditions for an Infrared Einstein Sector from Spectral Geometry}
 \author*[1]{\fnm{Jérôme} \sur{Beau}}\email{jerome.beau@cosmochrony.org}
 \affil*[1]{\orgname{Independent Researcher}, \country{France}}
-\date{15 November 2026, Version 3.9}
-\articletype{Version 3.9, 15 November 2026}
+\date{14 December 2026, Version 3.10}
+\articletype{Version 3.10, 14 December 2026}
 \hypersetup{
   pdftitle={Conditions for an Infrared Einstein Sector from Spectral Geometry},
   pdfauthor={Jérôme Beau},
@@ -69,8 +69,9 @@
   coefficient ratio satisfies $R L_4^2\ll1$, a power-counting statement that does not bound the non-local terms.
 
   Under the separate coherence-extensivity hypothesis, the determinantal Born--Infeld density is an admissible
-  tensorial completion of a supplied Einstein infrared term, but its hypotheses (C1)--(C5) do not select it uniquely:
-  an explicit one-parameter family of distinct admissible completions shares its infrared limit and saturation
+  tensorial completion of a supplied Einstein infrared term, but the paper's admissibility conditions do not select
+  it uniquely:
+  an explicit one-parameter family of admissible completions shares its infrared limit and saturation
   behaviour; among linear two-derivative carriers, the saturation condition on the Ricci endomorphism selects that
   endomorphism as the spectral carrier.
   \textbf{Interpretive status.}
@@ -1281,7 +1282,14 @@
       with Eddington-inspired Born--Infeld gravitational
       actions studied independently in the modified gravity
       literature~\cite{DeserGibbons1998,BanadosFerreira2010}.
-      The present setting differs in two respects.
+      The coincidence is one of Lagrangian form.
+      In~\eqref{eq:EBI-action}, $R_{\mu\nu}$ is the Ricci tensor of the metric~$g$, a metric formulation, as
+      in~\cite{DeserGibbons1998}; the theory of~\cite{BanadosFerreira2010} is formulated in the Palatini approach,
+      with a connection independent of the metric, and has second-order field equations.
+      The metric variation of~\eqref{eq:EBI-action} gives higher-derivative field equations, so the two theories
+      share their infrared limit but not their dynamics, and results established for the Palatini theory do not
+      transfer to~\eqref{eq:EBI-action} without a separate argument.
+      The present setting differs in two further respects.
       First, the EiBI form is not postulated as a modified
       gravity model but arises as a distinguished member of
       the family of completions allowed by the admissibility
@@ -1312,14 +1320,14 @@
       encodes the eigenvalue spectrum of the mixed Ricci
       endomorphism and governs the ultraviolet saturation
       regime.
-      Both share the algebraic form
-      $\tfrac{1}{2}\log\det(\cdot)$ because both originate
-      from the extensivity of admissible coherence:
-      the former over eigenvalue modes of~$A_g$, the latter
-      over eigenvalue directions of~$g^{-1}R$.
-      Admissible spectral extensivity is therefore the common
-      principle underlying both the infrared gravitational
-      response and the ultraviolet Born--Infeld completion.
+      Both have the algebraic form $\tfrac{1}{2}\log\det(\cdot)$, for different reasons.
+      For $S_\Pi$ the form is the definition of Section~\ref{sec:projective-entropy-covariant}.
+      For $S_{\mathrm{coh}}$ it is the determinantal member of the admissible family; under~[H-ext] every member is
+      a sum over the eigenvalue directions of~$g^{-1}R$ (Lemma~\ref{lem:extensivity-consequence}), and the
+      determinantal form is not selected within that family.
+      That a single extensivity principle underlies both the infrared response and the ultraviolet completion is an
+      interpretive reading, not a result of this paper: $S_\Pi$ is not derived here from [H-ext], and [H-ext] is a
+      hypothesis.
     \end{remark}
 
     \begin{remark}
@@ -1331,9 +1339,8 @@
       spectrum is not a multiple of the identity, and within its scope it leaves the trace parameter $\alpha$ free;
       Theorem~\ref{thm:uniqueness-completion}(o) selects $\alpha = 0$ through~(C3) applied to $X$.
       Lemma~\ref{lem:extensivity-consequence} is conditional
-      on~[H-ext], whose derivation from Axiom~A3
-      of~\cite{Beau2026m} together with the additional sector reading of A3 (Foundation Lemma~5.6) is
-      structurally motivated but not analytically closed.
+      on~[H-ext], which is not derived from Axiom~A3 of~\cite{Beau2026m}, even together with the additional sector
+      reading of A3 (Foundation Lemma~5.6); that reading only motivates it.
       Theorem~\ref{thm:uniqueness-completion} is therefore
       conditional on~[H-ext] and on the restriction of Lemma~\ref{lem:spectralcarrier}; its item~(o), the selection
       of the carrier among the completers $\exp\sum_i h(\mu_i)$ built on the carriers of that lemma, with $\mu_i$
@@ -1399,9 +1406,10 @@
     \]
     mapping a space of admissible configurations $F$ to a space of observable
     states $O$.
-    The space $F$ is not an external substrate: it is induced by the admissibility
-    structure of the observable states, with its internal organisation constrained
-    by the capacity axiom of the Born\textendash Infeld companion paper~\cite{Beau2026c}.
+    On the reading adopted in the programme, and not established in this paper, $F$ is not an external substrate
+    but is induced by the admissibility structure of the observable states.
+    The capacity axiom of the Born--Infeld companion paper~\cite{Beau2026c}, which bounds a discrete per-node rate,
+    does not by itself fix the organisation of~$F$.
     Such projections need not be injective: distinct admissible configurations may
     yield the same observable outcome.
 
